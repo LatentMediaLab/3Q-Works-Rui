@@ -1,0 +1,17 @@
+# TouchDesigner
+*.toe.bak
+Backup/
+*.toeNNN
+*.tox.bak
+
+# Cache
+.local/
+
+# OS
+.DS_Store
+Thumbs.db
+.env
+
+#others
+/testmovie
+/M53S-.ino
